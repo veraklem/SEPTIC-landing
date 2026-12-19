@@ -84,7 +84,11 @@ export function Hero() {
             </Reveal>
 
             <Reveal reduceMotion={reduceMotion} delay={1.1}>
-              <div className="mt-8 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
+              <p className="mt-7 inline-flex items-center gap-2 rounded-full border border-grass-600/30 bg-white/80 px-4 py-2 text-sm font-semibold text-ink">
+                <span className="h-2 w-2 rounded-full bg-grass-600" aria-hidden="true" />
+                {hero.saleBadge}
+              </p>
+              <div className="mt-4 flex flex-col gap-3 sm:flex-row sm:flex-wrap">
                 <Button
                   href={hero.ctaPrimary.href}
                   variant="primary"

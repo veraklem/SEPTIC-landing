@@ -27,6 +27,8 @@ export interface HeroContent {
   description: string
   ctaPrimary: { label: string; href: string }
   ctaSecondary: { label: string; href: string }
+  /** Плашка о старте продаж над кнопками hero. */
+  saleBadge: string
   /**
    * Цельный кадр: флакон уже стоит в водной сцене. Собирать hero из слоёв
    * (плоский фон + вырезка флакона) пробовали - флакон пересжимался и мылил,
@@ -60,6 +62,7 @@ export const hero: HeroContent = {
     'ИНБИО-СЕПТ помогает поддерживать микрофлору внутри системы, перерабатывать органику и снижать неприятный запах при регулярном применении.',
   ctaPrimary: { label: 'Купить на Ozon', href: site.ozon.url },
   ctaSecondary: { label: 'Как применять', href: '#usage' },
+  saleBadge: 'Уже в продаже на Ozon',
   imageSrc: '/images/hero/hero-product-scene.jpg',
   imageAlt:
     'Флакон биопрепарата ИНБИО-СЕПТ 100 мл в чистой водной сцене - живые бактерии для септиков и выгребных ям',
