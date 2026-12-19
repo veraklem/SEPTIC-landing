@@ -167,21 +167,6 @@ export const scenarios: {
   ],
 }
 
-export const composition: {
-  label: string
-  title: string
-  lead: string
-  footnote: string
-  imageAlt: string
-} = {
-  label: 'Состав',
-  title: 'Живые бактерии, подобранные под задачу',
-  lead: 'В основе ИНБИО-СЕПТ - живые полезные бактерии. В зависимости от назначения подбираются разные сообщества микроорганизмов, которые перерабатывают органику и поддерживают микрофлору системы.',
-  footnote: 'Точный состав и дозировка указаны на этикетке и в документации продукта.',
-  imageAlt:
-    'Микроскопные снимки шести родов бактерий в составе ИНБИО-СЕПТ: Rhodopseudomonas, Lactobacillus, Azotobacter, Cellulomonas, Pseudomonas, Bacillus',
-}
-
 export interface UsageStep {
   number: number
   title: string
@@ -305,39 +290,6 @@ export const howMechanism: {
 export const productFormats: { label: string; title: string } = {
   label: 'Форматы',
   title: 'Выберите свой объём',
-}
-
-export interface PlatformCard {
-  title: string
-  text: string
-}
-
-export const platform: {
-  kicker: string
-  title: string
-  subtitle: string
-  cards: PlatformCard[]
-  imageAlt: string
-} = {
-  kicker: 'INBIOLAB',
-  title: 'Платформа за продуктом',
-  subtitle:
-    'INBIOLAB больше 25 лет работает с микробными консорциумами для сельского хозяйства. ИНБИО-СЕПТ - те же штаммы и та же лаборатория, собранные в бытовой флакон для септика.',
-  cards: [
-    {
-      title: 'Живые культуры',
-      text: 'В основе - консорциум живых непатогенных бактерий.',
-    },
-    {
-      title: 'Подбор под задачу',
-      text: 'Штаммы подобраны под работу септиков и выгребных ям.',
-    },
-    {
-      title: 'Стабильная работа системы',
-      text: 'Регулярная поддержка помогает системе работать ровнее.',
-    },
-  ],
-  imageAlt: 'Полезные микроорганизмы под микроскопом - основа биопрепаратов платформы INBIOLAB',
 }
 
 export interface WhyBioRow {

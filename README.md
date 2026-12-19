@@ -33,7 +33,7 @@ src/
                   SoftGlassCard, LightGlassCard, ShinyText, MarketplaceButton,
                   ProductMockup, FadeIn, BackgroundVideo
     sections/   — секции страницы (Navbar, Hero, ProblemScenarios, HowItWorks,
-                  Benefits, UsageSteps, ProductFormats, TrustBlock, WhyBio,
+                  Benefits, UsageSteps, ProductFormats, WhyBio,
                   MarketplaceCTA, B2BBlock, FAQ, CtaFooter, FooterLinks)
 public/
   images/  — все изображения сайта (jpg/png), включая фон финального блока (CtaFooter)
@@ -64,7 +64,6 @@ public/
 | Файл | Используется в |
 |---|---|
 | `hero-scene.webp` | фон-иллюстрация в Hero |
-| `microbes-water.webp` | иллюстрация в TrustBlock |
 | `septic-scheme.webp` | схема в HowItWorks («Как работает») |
 | `product-bottle.webp` | флакон продукта (Hero, карточка формата в ProductFormats) |
 | `og-cover.jpg` | Open Graph превью (шаринг ссылки) |

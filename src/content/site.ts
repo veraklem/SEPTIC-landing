@@ -54,7 +54,6 @@ export const site: SiteConfig = {
     website: 'inbiolab.ru',
   },
   nav: [
-    { label: 'Состав', href: '#composition' },
     { label: 'Применение', href: '#usage' },
     { label: 'Форматы', href: '#formats' },
     { label: 'FAQ', href: '#faq' },
