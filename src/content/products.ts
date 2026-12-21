@@ -27,6 +27,8 @@ export interface ProductFormat {
 export interface ProductFormatComingSoon {
   id: string
   comingSoon: true
+  /** Крупно в плашке, например «1 л». */
+  volume: string
   title: string
   note: string
 }
@@ -63,5 +65,15 @@ export const products: ProductFormatEntry[] = [
     ozonUrl: 'https://www.ozon.ru/product/inbio-sept-5736437050/?at=1ral1SRw6MJAKoetkJX6aaPVSFTWlqG5&sh=NCR6OvDmbg',
     certificate: null, // TODO(client): ссылка на сертификат/декларацию
     available: true,
+  },
+  {
+    // Формат готовится: ни фото, ни ссылки на Ozon пока нет, поэтому это
+    // плашка во всю ширину сетки, а не карточка товара. Когда появятся фото и
+    // карточка на Ozon - заменить на полноценную запись по образцу выше.
+    id: 'bottle-1l',
+    comingSoon: true,
+    volume: '1 л',
+    title: 'ИНБИО-СЕПТ 1 л',
+    note: 'Большой флакон - скоро в продаже.',
   },
 ]

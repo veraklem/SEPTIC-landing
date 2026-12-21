@@ -1,0 +1,29 @@
+# Хостинг reg.ru (Apache). Файл копируется в dist при сборке.
+# Vercel его игнорирует, на reg.ru он должен лежать рядом с index.html.
+
+RewriteEngine On
+
+# Всегда https и без www: один адрес https://inbiosept.ru/
+RewriteCond %{HTTPS} !=on [OR]
+RewriteCond %{HTTP_HOST} ^www\. [NC]
+RewriteRule ^ https://inbiosept.ru%{REQUEST_URI} [R=301,L]
+
+# Файлы сборки с хешем в имени не меняются - кэшируем надолго.
+# index.html не кэшируем, чтобы обновления сайта приходили сразу.
+<IfModule mod_headers.c>
+  <FilesMatch "\.(js|css|woff2)$">
+    Header set Cache-Control "public, max-age=31536000, immutable"
+  </FilesMatch>
+  <FilesMatch "\.(webp|jpg|jpeg|png|svg|mp4)$">
+    Header set Cache-Control "public, max-age=604800"
+  </FilesMatch>
+  <FilesMatch "\.html$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
+
+<IfModule mod_deflate.c>
+  AddOutputFilterByType DEFLATE text/html text/css application/javascript image/svg+xml application/json
+</IfModule>
+
+ErrorDocument 404 /index.html

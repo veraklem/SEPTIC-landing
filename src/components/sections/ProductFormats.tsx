@@ -31,10 +31,20 @@ export function ProductFormats() {
         <div className="mt-8 grid gap-6 md:grid-cols-2 md:items-stretch md:gap-8">
           {products.map((product, i) =>
               product.comingSoon ? (
-                <FadeIn key={product.id} delay={0.1 + i * 0.08}>
-                  <div className="flex h-full flex-col items-center justify-center border border-ink-soft/20 p-8 text-center opacity-70">
-                    <h3 className="font-semibold text-ink">{product.title}</h3>
-                    <p className="mt-2 max-w-xs text-sm text-ink-soft">{product.note}</p>
+                <FadeIn key={product.id} delay={0.1 + i * 0.08} className="md:col-span-2">
+                  {/* Плашка будущего формата: во всю ширину под карточками, без
+                      фото и без кнопки покупки - нечего показывать и некуда вести. */}
+                  <div className="flex flex-col gap-4 border border-dashed border-sky-300 bg-white/70 px-6 py-5 sm:flex-row sm:items-center sm:gap-6 md:px-8">
+                    <p className="shrink-0 text-3xl font-bold text-ink">{product.volume}</p>
+                    <div className="flex-1">
+                      <h3 className="text-sm font-semibold uppercase tracking-[0.08em] text-sky-700">
+                        {product.title}
+                      </h3>
+                      <p className="mt-1 text-sm text-ink-soft">{product.note}</p>
+                    </div>
+                    <span className="inline-flex w-fit shrink-0 items-center rounded-[8px] border border-sky-200 bg-sky-50 px-2.5 py-1 text-[0.68rem] font-semibold uppercase tracking-wide text-sky-700">
+                      Скоро
+                    </span>
                   </div>
                 </FadeIn>
               ) : (
