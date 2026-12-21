@@ -111,20 +111,9 @@ export function Navbar() {
       }`}
     >
       <Container className="flex h-20 items-center justify-between">
-        {/* Бренд-локап: продукт ИНБИО-СЕПТ - линейка внутри INBIOLAB. */}
-        <div className="flex items-baseline gap-2.5">
-          <a href="/" className="text-lg font-extrabold tracking-tight text-ink">
-            {site.product}
-          </a>
-          <a
-            href="https://inbiolab.ru"
-            target="_blank"
-            rel="noopener noreferrer"
-            className="hidden text-xs font-semibold text-lilac-600 transition-colors hover:text-lilac-700 sm:inline"
-          >
-            by INBIOLAB
-          </a>
-        </div>
+        <a href="/" className="text-lg font-extrabold tracking-tight text-ink">
+          {site.product}
+        </a>
 
         <nav aria-label="Основная навигация" className="hidden gap-6 lg:flex">
           {site.nav.map((item) => (
