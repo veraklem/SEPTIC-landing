@@ -2,7 +2,6 @@ import { Fragment, useEffect, useState, type ReactNode } from 'react'
 import { AnimatePresence, motion, useReducedMotion } from 'framer-motion'
 import { ArrowRight, CalendarCheck, Recycle, Sprout, Wind, type LucideIcon } from 'lucide-react'
 import { Container } from '../ui/Container'
-import { SectionLabel } from '../ui/SectionLabel'
 import { Button } from '../ui/Button'
 import { hero } from '../../content/sections'
 
@@ -63,10 +62,6 @@ export function Hero() {
               была разорвана justify-between на верх и низ, и посередине
               зияла пустота. */}
           <div className="flex w-full flex-col justify-center py-4 lg:max-w-[56%] lg:py-12">
-            <Reveal reduceMotion={reduceMotion} delay={0.15}>
-              <SectionLabel>{hero.label}</SectionLabel>
-            </Reveal>
-
             <HeadlineReveal reduceMotion={reduceMotion} />
 
             {/* Задержки 0.9/1.0/1.1 - после старта последнего слова заголовка
@@ -255,7 +250,7 @@ const HEADLINE_WORD_STARTS = hero.headlineLines.map((_, li) =>
  */
 function HeadlineReveal({ reduceMotion }: { reduceMotion: boolean }) {
   return (
-    <h1 id="hero-title" className="mt-4 text-hero">
+    <h1 id="hero-title" className="text-hero">
       {hero.headlineLines.map((line, li) => (
         <span key={li} className="block">
           {line.words.map((word, wi) => {

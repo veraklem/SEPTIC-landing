@@ -17,7 +17,6 @@ export interface HeroPanelCard {
 }
 
 export interface HeroContent {
-  label: string
   productName: string
   /** Заголовок построчно; каждое слово анимируется отдельно (reveal). */
   headlineLines: HeroHeadlineLine[]
@@ -50,7 +49,6 @@ export interface HeroContent {
 }
 
 export const hero: HeroContent = {
-  label: 'Биопрепарат от INBIOLAB',
   productName: 'ИНБИО-СЕПТ',
   headlineLines: [
     { words: ['Живые', 'бактерии'], tone: 'strong' },
